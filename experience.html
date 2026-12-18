@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Professional Experience — Shadi Rahimfallah</title>
-<meta name="description" content="Shadi Rahimfallah — five years as a financial and economic analyst in diagnostics and economic consulting.">
+<meta name="description" content="Shadi Rahimfallah — five years of accounting and financial and economic analysis in diagnostics and economic consulting.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css?v6">
@@ -18,6 +18,11 @@
   .skills dd { margin: 0; display: flex; flex-wrap: wrap; gap: .45rem; }
   .skills dd span { display: inline-block; padding: .22rem .7rem; font-size: .92rem; line-height: 1.4;
     border: 1px solid rgba(127,127,127,.4); border-radius: 999px; white-space: nowrap; }
+  /* One job, two periods */
+  .role-focus { margin: .25rem 0 .9rem; font-weight: 700; }
+  .role-period { margin: 0 0 1rem; padding-left: 1rem; border-left: 2px solid rgba(127,127,127,.35); }
+  .role-period p { margin: 0; }
+  .role-period .period { font-weight: 600; margin-bottom: .2rem; }
   @media (max-width: 640px) {
     .skills .row { grid-template-columns: 1fr; }
     .skills dd span { white-space: normal; }
@@ -47,19 +52,23 @@
 </div>
 
 <main>
-  <h3 class="item-title">Senior Financial &amp; Economic Analyst&nbsp;| Accounting</h3>
-  <p class="item-meta">Partogen Beh Tashkhis, Tehran · 2019–2021</p>
-  <p>Financial &amp; market analysis · Business cases for new products · Market sizing ·
-  Cost and throughput modelling · Pricing and volume assumptions · Scenario and sensitivity analysis ·
-  Capacity planning · Investment case for COVID-19 PCR testing · Reporting to CEOs and shareholders</p>
+  <h3 class="item-title">Accountant</h3>
+  <p class="item-meta">Partogen Beh Tashkhis, Tehran · 2016–2021</p>
+  <p class="role-focus">Financial &amp; Economic Analysis</p>
 
-  <hr class="sep">
+  <div class="role-period">
+    <p class="period">2019–2021 · Promoted to broader responsibilities</p>
+    <p>Financial &amp; market analysis · Business cases for new products · Market sizing ·
+    Cost and throughput modelling · Pricing and volume assumptions · Scenario and sensitivity analysis ·
+    Capacity planning · Investment case for COVID-19 PCR testing · Reporting to CEOs and shareholders</p>
+  </div>
 
-  <h3 class="item-title">Financial &amp; Economic Analyst&nbsp;| Accounting</h3>
-  <p class="item-meta">Partogen Beh Tashkhis, Tehran · 2016–2019</p>
-  <p>Financial reporting · Budgeting and variance analysis · Financial statements · Forecasting ·
-  Sourcing and landed-cost modelling · Currency exposure · Inventory and capacity utilisation ·
-  Demand and pricing models · Market sizing · Competitor analysis</p>
+  <div class="role-period">
+    <p class="period">2016–2019</p>
+    <p>Financial reporting · Budgeting and variance analysis · Financial statements · Forecasting ·
+    Sourcing and landed-cost modelling · Currency exposure · Inventory and capacity utilisation ·
+    Demand and pricing models · Market sizing · Competitor analysis</p>
+  </div>
 
   <hr class="sep">
 
